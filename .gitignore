@@ -1,0 +1,9 @@
+#Ignorar el archivo de configuracion que continene nuestras credenciales
+config.yaml
+
+#Ignorar carpetas de caché de python
+__pycache__/
+
+#Ignorar carpetas de entornos virtuales
+.venv/
+venv/
